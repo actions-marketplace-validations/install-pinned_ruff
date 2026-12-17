@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install ruff from PyPI
-        uses: install-pinned/ruff@7885c2c81d52bf8cda62aef69a8bc93dd3764fbd  # 0.17.7
+        uses: install-pinned/ruff@b03c438b5c58b8cb5af435076d4886e45d1612b2  # 0.17.8
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
